@@ -1,0 +1,6 @@
+Day 1: ops-lab folder banaya, server.conf likhi
+Day 2: server.conf ka backup liya, env=staging kiya, backup folder mein rakha
+Day 3: server.conf ko 640 kiya, pehli script hello.sh chalayi, chmod seekha
+Day 4: nginx lagaya, outage banaya aur systemctl se theek kiya, ps/ss/df seekha
+Day 5: SSH key pair banayi, public key authorized_keys mein lagayi, bina password login
+Day 6: check_nginx.sh likhi: variable, if/else, exit status, chmod u+x seekha
